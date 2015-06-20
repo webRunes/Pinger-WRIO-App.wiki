@@ -7,9 +7,9 @@ Make clone of WRIO-InternetOS from https://github.com/webRunes/WRIO-InternetOS
 Install all packages by $ npm install   command 
 
 * Windows (it`s work for me): 
-   + [Download](https://www.python.org/download/releases/2.7/) and install Python v2.7 (NOT v3.*, it`s NOT supported). Make sure that you have a PYTHON environment variable, and it is set to _drive:\path\to\python.exe_, not to a folder.
+   + [Download](https://www.python.org/download/releases/2.7/) and install Python v2.7 (**NOT** v3.*, it`s NOT supported). Make sure that you have a PYTHON environment variable, and it is set to _drive:\path\to\python.exe_, not to a folder.
    + [Download](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) and install Microsoft Visual Studio 2013 Express for Windows Desktop.
-   + Download [x86](http://ftp.gnome.org/pub/gnome/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip) [x64](http://ftp.gnome.org/pub/gnome/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) GTK+ 2.x bundle and unzip it to _C:\GTK\_ folder.
+   + Download [x86](http://ftp.gnome.org/pub/gnome/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip) [x64](http://ftp.gnome.org/pub/gnome/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) GTK+ 2.x (**NOT** GTK+ 3.*) bundle and unzip it to _C:\GTK\_ folder.
    + run `npm install` command
 
 ### Step 3:
